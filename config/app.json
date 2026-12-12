@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "stellar-view",
+  "packageName": "com.stellar.view.ranhyuga.dev",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "file_manager",
+    "bluetooth",
+    "wake_lock"
+  ]
 }
